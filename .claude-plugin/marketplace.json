@@ -11,6 +11,16 @@
       "name": "obsidian-brain-map",
       "source": "./plugins/obsidian-brain-map",
       "description": "옵시디안 볼트의 노트 연결 구조를 분석해 사고 패턴을 그려주는 스킬"
+    },
+    {
+      "name": "axi",
+      "source": {
+        "source": "github",
+        "repo": "kunchenguid/axi"
+      },
+      "skills": ["./.agents/skills/axi"],
+      "strict": false,
+      "description": "Design principles for agent-facing CLI ergonomics (TOON output, minimal schemas, truncation, pre-computed aggregates) — kunchenguid/axi 그대로 참조, 코드 복사 아님"
     }
   ]
 }
