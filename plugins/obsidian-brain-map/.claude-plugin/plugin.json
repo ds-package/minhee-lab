@@ -1,0 +1,9 @@
+{
+  "name": "obsidian-brain-map",
+  "description": "Analyzes an Obsidian vault's note-link graph and turns it into a playful character portrait of how you think",
+  "version": "0.3.0",
+  "author": {
+    "name": "Minhee Yoon"
+  },
+  "keywords": ["obsidian", "pkm", "second-brain", "graph", "visualization"]
+}
